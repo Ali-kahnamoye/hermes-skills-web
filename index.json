@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-13",
+  "repo": "Ali-kahnamoye/hermes-skills-web",
+  "skill_count": 1,
+  "total_files": 3,
+  "total_bytes": 23152,
+  "categories": {
+    "web": 1
+  },
+  "skills": [
+    {
+      "name": "blocked-page-recovery",
+      "description": "Use when a fetch fails: 403/429, paywall, WAF, bot wall.",
+      "category": "web",
+      "path": "skills/web/blocked-page-recovery",
+      "skill_md": "skills/web/blocked-page-recovery/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "Research",
+        "Archives",
+        "Wayback",
+        "Paywall",
+        "WAF",
+        "Fallback"
+      ],
+      "files": 3,
+      "bytes": 23152,
+      "dirs": [
+        "scripts"
+      ]
+    }
+  ]
+}
